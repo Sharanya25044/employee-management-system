@@ -1,0 +1,2 @@
+INSERT IGNORE INTO departments(id,name,location) VALUES(1,'Engineering','Hyderabad'),(2,'Operations','Hyderabad');
+INSERT IGNORE INTO employees(id,name,email,department_id,job_title,salary) VALUES(1,'Demo Employee','employee@example.com',1,'Developer',45000);
